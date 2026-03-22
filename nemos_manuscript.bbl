@@ -1,0 +1,277 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{13}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Baylin and Jones(2011)]%
+        {Baylin2011}
+\bibfield{author}{\bibinfo{person}{S.~B. Baylin} {and} \bibinfo{person}{P.~A.
+  Jones}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{A decade of exploring the cancer
+  epigenome—biological and translational implications}.
+\newblock \bibinfo{journal}{\emph{Nature Reviews Cancer}}  \bibinfo{volume}{11}
+  (\bibinfo{year}{2011}), \bibinfo{pages}{726--734}.
+\newblock
+\href{https://doi.org/10.1038/nrc3130}{doi:\nolinkurl{10.1038/nrc3130}}
+
+
+\bibitem[Brennan et~al\mbox{.}(2013)]%
+        {Brennan2013}
+\bibfield{author}{\bibinfo{person}{C.~W. Brennan}, \bibinfo{person}{R.~G.
+  Verhaak}, \bibinfo{person}{A. McKenna}, \bibinfo{person}{B. Campos},
+  \bibinfo{person}{H. Noushmehr}, \bibinfo{person}{S.~R. Salama},
+  \bibinfo{person}{S. Zheng}, \bibinfo{person}{D. Chakravarty},
+  \bibinfo{person}{J.~Z. Sanborn}, \bibinfo{person}{S.~H. Berman},
+  \bibinfo{person}{R. Beroukhim}, \bibinfo{person}{B. Bernard},
+  \bibinfo{person}{C.~J. Wu}, \bibinfo{person}{G. Genovese},
+  \bibinfo{person}{I. Shmulevich}, \bibinfo{person}{J. Barnholtz-Sloan},
+  \bibinfo{person}{L. Zou}, \bibinfo{person}{R. Vegesna},
+  \bibinfo{person}{S.~A. Shukla}, \bibinfo{person}{G. Ciriello},
+  \bibinfo{person}{W.~K. Yung}, \bibinfo{person}{H. Zhang}, \bibinfo{person}{C.
+  Sougnez}, \bibinfo{person}{T. Mikkelsen}, \bibinfo{person}{K. Aldape},
+  \bibinfo{person}{D.~D. Bigner}, \bibinfo{person}{E.~G. Van~Meir},
+  \bibinfo{person}{M. Prados}, \bibinfo{person}{A. Sloan},
+  \bibinfo{person}{K.~L. Black}, \bibinfo{person}{J. Eschbacher},
+  \bibinfo{person}{G. Finocchiaro}, \bibinfo{person}{W. Friedman},
+  \bibinfo{person}{D.~W. Andrews}, \bibinfo{person}{A. Guha},
+  \bibinfo{person}{M. Iacocca}, \bibinfo{person}{B.~P. O'Neill},
+  \bibinfo{person}{G. Foltz}, \bibinfo{person}{J. Myers},
+  \bibinfo{person}{D.~J. Weisenberger}, \bibinfo{person}{R. Penny},
+  \bibinfo{person}{R. Kucherlapati}, \bibinfo{person}{C.~M. Perou},
+  \bibinfo{person}{D.~N. Hayes}, \bibinfo{person}{R. Gibbs},
+  \bibinfo{person}{M. Marra}, \bibinfo{person}{G.~B. Mills},
+  \bibinfo{person}{E. Lander}, \bibinfo{person}{P. Spellman},
+  \bibinfo{person}{R. Wilson}, \bibinfo{person}{C. Sander},
+  \bibinfo{person}{J.~N. Weinstein}, \bibinfo{person}{M. Meyerson},
+  \bibinfo{person}{S. Gabriel}, \bibinfo{person}{P.~W. Laird}, {and}
+  \bibinfo{person}{L. Chin}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{The somatic genomic landscape of glioblastoma}.
+\newblock \bibinfo{journal}{\emph{Cell}} \bibinfo{volume}{155},
+  \bibinfo{number}{2} (\bibinfo{year}{2013}), \bibinfo{pages}{462--477}.
+\newblock
+\href{https://doi.org/10.1016/j.cell.2013.09.034}{doi:\nolinkurl{10.1016/j.cell.2013.09.034}}
+
+
+\bibitem[Cox(1972)]%
+        {Cox1972}
+\bibfield{author}{\bibinfo{person}{D.~R. Cox}.}
+  \bibinfo{year}{1972}\natexlab{}.
+\newblock \showarticletitle{Regression Models and Life-Tables}.
+\newblock \bibinfo{journal}{\emph{Journal of the Royal Statistical Society.
+  Series B (Methodological)}} \bibinfo{volume}{34}, \bibinfo{number}{2}
+  (\bibinfo{year}{1972}), \bibinfo{pages}{187--220}.
+\newblock
+
+
+\bibitem[Eraslan et~al\mbox{.}(2019)]%
+        {Eraslan2019}
+\bibfield{author}{\bibinfo{person}{G. Eraslan}, \bibinfo{person}{Ž. Avsec},
+  \bibinfo{person}{J. Gagneur}, {and} \bibinfo{person}{F.~J. Theis}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Deep learning: new computational modelling
+  techniques for genomics}.
+\newblock \bibinfo{journal}{\emph{Nature Reviews Genetics}}
+  \bibinfo{volume}{20} (\bibinfo{year}{2019}), \bibinfo{pages}{389--403}.
+\newblock
+\href{https://doi.org/10.1038/s41576-019-0122-6}{doi:\nolinkurl{10.1038/s41576-019-0122-6}}
+
+
+\bibitem[Feinberg et~al\mbox{.}(2018)]%
+        {Feinberg2018}
+\bibfield{author}{\bibinfo{person}{A.~P. Feinberg}, \bibinfo{person}{M.~A.
+  Koldobskiy}, {and} \bibinfo{person}{A. Göndör}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Epigenetic modulators, modifiers and mediators in
+  cancer aetiology and progression}.
+\newblock \bibinfo{journal}{\emph{Nature Reviews Genetics}}
+  \bibinfo{volume}{17} (\bibinfo{year}{2018}), \bibinfo{pages}{284--299}.
+\newblock
+\href{https://doi.org/10.1038/nrg.2016.13}{doi:\nolinkurl{10.1038/nrg.2016.13}}
+
+
+\bibitem[Hegi et~al\mbox{.}(2005)]%
+        {Hegi2005}
+\bibfield{author}{\bibinfo{person}{M.~E. Hegi}, \bibinfo{person}{A.~C.
+  Diserens}, \bibinfo{person}{T. Gorlia}, \bibinfo{person}{M.~F. Hamou},
+  \bibinfo{person}{N. de Tribolet}, \bibinfo{person}{M. Weller},
+  \bibinfo{person}{J.~M. Kros}, \bibinfo{person}{J.~A. Hainfellner},
+  \bibinfo{person}{W. Mason}, \bibinfo{person}{L. Mariani},
+  \bibinfo{person}{J.~E. Bromberg}, \bibinfo{person}{P. Hau},
+  \bibinfo{person}{R.~O. Mirimanoff}, \bibinfo{person}{J.~G. Cairncross},
+  \bibinfo{person}{R.~C. Janzer}, {and} \bibinfo{person}{R. Stupp}.}
+  \bibinfo{year}{2005}\natexlab{}.
+\newblock \showarticletitle{MGMT gene silencing and benefit from temozolomide
+  in glioblastoma}.
+\newblock \bibinfo{journal}{\emph{New England Journal of Medicine}}
+  \bibinfo{volume}{352}, \bibinfo{number}{10} (\bibinfo{year}{2005}),
+  \bibinfo{pages}{997--1003}.
+\newblock
+\href{https://doi.org/10.1056/NEJMoa043331}{doi:\nolinkurl{10.1056/NEJMoa043331}}
+
+
+\bibitem[Network(2008)]%
+        {TCGA2008}
+\bibfield{author}{\bibinfo{person}{The Cancer Genome Atlas~Research Network}.}
+  \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Comprehensive genomic characterization defines
+  human glioblastoma genes and core pathways}.
+\newblock \bibinfo{journal}{\emph{Nature}}  \bibinfo{volume}{455}
+  (\bibinfo{year}{2008}), \bibinfo{pages}{1061--1068}.
+\newblock
+\href{https://doi.org/10.1038/nature07385}{doi:\nolinkurl{10.1038/nature07385}}
+
+
+\bibitem[Noushmehr et~al\mbox{.}(2010)]%
+        {Noushmehr2010}
+\bibfield{author}{\bibinfo{person}{H. Noushmehr}, \bibinfo{person}{D.~J.
+  Weisenberger}, \bibinfo{person}{K. Diefes}, \bibinfo{person}{H.~S. Phillips},
+  \bibinfo{person}{K. Pujara}, \bibinfo{person}{B.~P. Berman},
+  \bibinfo{person}{F. Pan}, \bibinfo{person}{C.~E. Pelloski},
+  \bibinfo{person}{E.~P. Sulman}, \bibinfo{person}{K.~P. Bhat},
+  \bibinfo{person}{R.~G. Verhaak}, \bibinfo{person}{K.~A. Hoadley},
+  \bibinfo{person}{D.~N. Hayes}, \bibinfo{person}{C.~M. Perou},
+  \bibinfo{person}{H.~K. Schmidt}, \bibinfo{person}{L. Ding},
+  \bibinfo{person}{R.~K. Wilson}, \bibinfo{person}{D. Van Den~Berg},
+  \bibinfo{person}{H. Shen}, \bibinfo{person}{H. Bengtsson},
+  \bibinfo{person}{P. Neuvial}, \bibinfo{person}{L.~M. Cope},
+  \bibinfo{person}{J. Buckley}, \bibinfo{person}{J.~G. Herman},
+  \bibinfo{person}{S.~B. Baylin}, \bibinfo{person}{P.~W. Laird}, {and}
+  \bibinfo{person}{Cancer Genome Atlas~Research Network}.}
+  \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Identification of a CpG island methylator phenotype
+  that defines a distinct subgroup of glioma}.
+\newblock \bibinfo{journal}{\emph{Cancer Cell}} \bibinfo{volume}{17},
+  \bibinfo{number}{5} (\bibinfo{year}{2010}), \bibinfo{pages}{510--522}.
+\newblock
+\href{https://doi.org/10.1016/j.ccr.2010.03.017}{doi:\nolinkurl{10.1016/j.ccr.2010.03.017}}
+
+
+\bibitem[Ostrom et~al\mbox{.}(2019)]%
+        {Ostrom2019}
+\bibfield{author}{\bibinfo{person}{Q.~T. Ostrom}, \bibinfo{person}{G. Cioffi},
+  \bibinfo{person}{H. Gittleman}, \bibinfo{person}{N. Patil},
+  \bibinfo{person}{K. Waite}, \bibinfo{person}{C. Kruchko}, {and}
+  \bibinfo{person}{J.~S. Barnholtz-Sloan}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{CBTRUS Statistical Report: Primary Brain and Other
+  Central Nervous System Tumors Diagnosed in the United States in 2012–2016}.
+\newblock \bibinfo{journal}{\emph{Neuro-Oncology}}  \bibinfo{volume}{21}
+  (\bibinfo{year}{2019}), \bibinfo{pages}{v1--v100}.
+\newblock
+\href{https://doi.org/10.1093/neuonc/noz150}{doi:\nolinkurl{10.1093/neuonc/noz150}}
+
+
+\bibitem[Parsons et~al\mbox{.}(2008)]%
+        {Parsons2008}
+\bibfield{author}{\bibinfo{person}{D.~W. Parsons}, \bibinfo{person}{S. Jones},
+  \bibinfo{person}{X. Zhang}, \bibinfo{person}{J.~C. Lin},
+  \bibinfo{person}{R.~J. Leary}, \bibinfo{person}{P. Angenendt},
+  \bibinfo{person}{P. Mankoo}, \bibinfo{person}{H. Carter},
+  \bibinfo{person}{I.~M. Siu}, \bibinfo{person}{G.~L. Gallia},
+  \bibinfo{person}{A. Olivi}, \bibinfo{person}{R. McLendon},
+  \bibinfo{person}{B.~A. Rasheed}, \bibinfo{person}{S. Keir},
+  \bibinfo{person}{T. Nikolskaya}, \bibinfo{person}{Y. Nikolsky},
+  \bibinfo{person}{D.~A. Busam}, \bibinfo{person}{H. Tekleab},
+  \bibinfo{person}{L.~A. Diaz}, \bibinfo{person}{J. Hartigan},
+  \bibinfo{person}{D.~R. Smith}, \bibinfo{person}{R.~L. Strausberg},
+  \bibinfo{person}{S.~K.~N. Marie}, \bibinfo{person}{S.~M.~O. Shinjo},
+  \bibinfo{person}{H. Yan}, \bibinfo{person}{G.~J. Riggins},
+  \bibinfo{person}{D.~D. Bigner}, \bibinfo{person}{R. Karchin},
+  \bibinfo{person}{N. Papadopoulos}, \bibinfo{person}{G. Parmigiani},
+  \bibinfo{person}{B. Vogelstein}, \bibinfo{person}{V.~E. Velculescu}, {and}
+  \bibinfo{person}{K.~W. Kinzler}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{An integrated genomic analysis of human
+  glioblastoma multiforme}.
+\newblock \bibinfo{journal}{\emph{Science}} \bibinfo{volume}{321},
+  \bibinfo{number}{5897} (\bibinfo{year}{2008}), \bibinfo{pages}{1807--1812}.
+\newblock
+\href{https://doi.org/10.1126/science.1164382}{doi:\nolinkurl{10.1126/science.1164382}}
+
+
+\bibitem[Stupp et~al\mbox{.}(2005)]%
+        {Stupp2005}
+\bibfield{author}{\bibinfo{person}{R. Stupp}, \bibinfo{person}{W.~P. Mason},
+  \bibinfo{person}{M.~J. van~den Bent}, \bibinfo{person}{M. Weller},
+  \bibinfo{person}{B. Fisher}, \bibinfo{person}{M.~J.~B. Taphoorn},
+  \bibinfo{person}{K. Belanger}, \bibinfo{person}{A.~A. Brandes},
+  \bibinfo{person}{C. Marosi}, \bibinfo{person}{U. Bogdahn},
+  \bibinfo{person}{J. Curschmann}, \bibinfo{person}{R.~C. Janzer},
+  \bibinfo{person}{S.~K. Ludwin}, \bibinfo{person}{T. Gorlia},
+  \bibinfo{person}{A. Allgeier}, \bibinfo{person}{D. Lacombe},
+  \bibinfo{person}{J.~G. Cairncross}, \bibinfo{person}{E. Eisenhauer}, {and}
+  \bibinfo{person}{R.~O. Mirimanoff}.} \bibinfo{year}{2005}\natexlab{}.
+\newblock \showarticletitle{Radiotherapy plus concomitant and adjuvant
+  temozolomide for glioblastoma}.
+\newblock \bibinfo{journal}{\emph{New England Journal of Medicine}}
+  \bibinfo{volume}{352}, \bibinfo{number}{10} (\bibinfo{year}{2005}),
+  \bibinfo{pages}{987--996}.
+\newblock
+\href{https://doi.org/10.1056/NEJMoa043330}{doi:\nolinkurl{10.1056/NEJMoa043330}}
+
+
+\bibitem[Turcan et~al\mbox{.}(2012)]%
+        {Turcan2012}
+\bibfield{author}{\bibinfo{person}{S. Turcan}, \bibinfo{person}{D. Rohle},
+  \bibinfo{person}{A. Goenka}, \bibinfo{person}{L.~A. Walsh},
+  \bibinfo{person}{F. Fang}, \bibinfo{person}{E. Yilmaz}, \bibinfo{person}{C.
+  Campos}, \bibinfo{person}{A.~W. Fabius}, \bibinfo{person}{C. Lu},
+  \bibinfo{person}{P.~S. Ward}, \bibinfo{person}{C.~B. Thompson},
+  \bibinfo{person}{A. Kaufman}, \bibinfo{person}{O. Guryanova},
+  \bibinfo{person}{R. Levine}, \bibinfo{person}{A. Heguy}, \bibinfo{person}{A.
+  Viale}, \bibinfo{person}{L.~G. Morris}, \bibinfo{person}{J.~T. Huse},
+  \bibinfo{person}{I.~K. Mellinghoff}, {and} \bibinfo{person}{T.~A. Chan}.}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{IDH1 mutation is sufficient to establish the glioma
+  hypermethylator phenotype}.
+\newblock \bibinfo{journal}{\emph{Nature}} \bibinfo{volume}{483},
+  \bibinfo{number}{7390} (\bibinfo{year}{2012}), \bibinfo{pages}{479--483}.
+\newblock
+\href{https://doi.org/10.1038/nature10866}{doi:\nolinkurl{10.1038/nature10866}}
+
+
+\bibitem[Vaswani et~al\mbox{.}(2017)]%
+        {Vaswani2017}
+\bibfield{author}{\bibinfo{person}{Ashish Vaswani}, \bibinfo{person}{Noam
+  Shazeer}, \bibinfo{person}{Niki Parmar}, \bibinfo{person}{Jakob Uszkoreit},
+  \bibinfo{person}{Llion Jones}, \bibinfo{person}{Aidan~N Gomez},
+  \bibinfo{person}{Łukasz Kaiser}, {and} \bibinfo{person}{Illia Polosukhin}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Attention is All You Need}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}. \bibinfo{pages}{5998--6008}.
+\newblock
+
+
+\end{thebibliography}
