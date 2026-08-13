@@ -1,0 +1,26 @@
+.env
+.DS_Store
+.vscode/
+*.tar.gz
+__pycache__/
+.venv/
+venv/
+*.Rhistory
+*.RData
+xena_data/
+**/~$*
+Sun_Mar__1_14_05_13_2026_0.tar.gz
+extraction.log
+temp_engineering.log
+squarespace_manager.py
+CLINE_SETUP_GUIDE.md
+
+# Large raw Xena downloads (re-fetch with rebuild/01_download_tcga_gbm.R)
+rebuild/data/raw/
+*.gz
+
+# Local/editor clutter and legacy archives not needed for reproduction
+JAIR_AuthorKit/
+JAIR AuthorKit-OTH.zip
+MASTER_PLAN.docx
+📄 Research.docx

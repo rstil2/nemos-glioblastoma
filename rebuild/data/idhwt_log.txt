@@ -1,0 +1,43 @@
+hm450_all | clinical | n=133 | C=0.676
+There were 50 or more warnings (use warnings() to see the first 50)
+hm450_IDH1wt | clinical | n=126 | C=0.658
+There were 50 or more warnings (use warnings() to see the first 50)
+hm450_all | clinical_MGMT | n=133 | C=0.673
+There were 50 or more warnings (use warnings() to see the first 50)
+hm450_IDH1wt | clinical_MGMT | n=126 | C=0.652
+There were 50 or more warnings (use warnings() to see the first 50)
+mutclin_all | clinical | n=310 | C=0.629
+There were 50 or more warnings (use warnings() to see the first 50)
+mutclin_IDH1wt | clinical | n=294 | C=0.601
+There were 50 or more warnings (use warnings() to see the first 50)
+null device 
+          1 
+           cohort      features  model     n events idh1_mut_excluded    cindex
+           <char>        <char> <char> <int>  <int>            <lgcl>     <num>
+1:      hm450_all      clinical    cox   133     89              TRUE 0.6762925
+2:   hm450_IDH1wt      clinical    cox   126     88              TRUE 0.6577140
+3:      hm450_all clinical_MGMT    cox   133     89              TRUE 0.6732657
+4:   hm450_IDH1wt clinical_MGMT    cox   126     88              TRUE 0.6519901
+5:    mutclin_all      clinical    cox   310    237              TRUE 0.6286382
+6: mutclin_IDH1wt      clinical    cox   294    232              TRUE 0.6011463
+      ci_low   ci_high
+       <num>     <num>
+1: 0.6091660 0.7395566
+2: 0.5935558 0.7246138
+3: 0.5851745 0.7427561
+4: 0.5807405 0.7159071
+5: 0.5869406 0.6720267
+6: 0.5598311 0.6427416
+         cohort   gene     n events mut_n        HR    CI_low  CI_high
+         <char> <char> <int>  <int> <int>     <num>     <num>    <num>
+1: hm450_IDH1wt   TP53   126     88    29 0.9277003 0.3247548 2.650085
+2: hm450_IDH1wt   PTEN   126     88    43 0.4759669 0.1886560 1.200834
+3: hm450_IDH1wt   EGFR   126     88    27 0.7142480 0.2292447 2.225352
+4: hm450_IDH1wt    NF1   126     88    18 1.7756210 0.5131166 6.144471
+           p     p_adj
+       <num>     <num>
+1: 0.8885532 0.8885532
+2: 0.1158622 0.4634488
+3: 0.5616454 0.7488605
+4: 0.3646699 0.7293398
+IDH-WT sensitivity complete

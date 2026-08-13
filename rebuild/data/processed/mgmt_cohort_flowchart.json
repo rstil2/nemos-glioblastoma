@@ -1,0 +1,11 @@
+{
+  "hm450_mgmt_samples": 155,
+  "hm27_mgmt_samples": 288,
+  "mutclin_with_mgmt_any": 263,
+  "multiomics_hm450_n": 133,
+  "multiomics_hm27_n": 132,
+  "multiomics_hm450_events": 89,
+  "multiomics_hm27_events": 104,
+  "mgmt_meth_rate_hm450": 0.4361,
+  "mgmt_meth_rate_hm27": 0.4091
+}

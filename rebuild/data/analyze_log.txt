@@ -1,0 +1,41 @@
+=== Benchmarks: mutclin n=310 ===
+mutclin_n310 | clinical | cox | C=0.627
+mutclin_n310 | clinical | coxnet | C=0.604
+mutclin_n310 | clinical | rsf | C=0.586
+mutclin_n310 | mutations | cox | C=0.537
+mutclin_n310 | mutations | coxnet | C=0.522
+mutclin_n310 | mutations | rsf | C=0.53
+mutclin_n310 | clinical_mutations | cox | C=0.607
+mutclin_n310 | clinical_mutations | coxnet | C=0.591
+mutclin_n310 | clinical_mutations | rsf | C=0.613
+There were 50 or more warnings (use warnings() to see the first 50)
+=== Benchmarks: multiomics n=133 ===
+multiomics_n133 | clinical | cox | C=0.678
+multiomics_n133 | clinical | coxnet | C=0.655
+multiomics_n133 | clinical | rsf | C=0.648
+multiomics_n133 | mutations | cox | C=0.583
+multiomics_n133 | mutations | coxnet | C=0.574
+multiomics_n133 | mutations | rsf | C=0.582
+multiomics_n133 | methylation | cox | C=0.555
+multiomics_n133 | methylation | coxnet | C=NA
+multiomics_n133 | methylation | rsf | C=0.52
+multiomics_n133 | clinical_mutations | cox | C=0.643
+multiomics_n133 | clinical_mutations | coxnet | C=0.613
+multiomics_n133 | clinical_mutations | rsf | C=0.663
+multiomics_n133 | multiomics | cox | C=0.646
+multiomics_n133 | multiomics | coxnet | C=0.64
+multiomics_n133 | multiomics | rsf | C=0.659
+There were 50 or more warnings (use warnings() to see the first 50)
+Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  3,5 ; coefficient may be infinite. 
+Power TP53 prev=0.27 HR1.5=0.17 HR2.0=0.34
+Power PTEN prev=0.33 HR1.5=0.2 HR2.0=0.38
+Power EGFR prev=0.2 HR1.5=0.16 HR2.0=0.31
+Error in if (length(hit) && p[hit[1], "Pr(>|z|)"] < 0.05) reject <- reject +  : 
+  missing value where TRUE/FALSE needed
+Calls: power_sim
+In addition: Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  3 ; coefficient may be infinite. 
+Execution halted

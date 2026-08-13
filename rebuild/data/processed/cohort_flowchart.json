@@ -1,0 +1,18 @@
+{
+  "clinical_rows": 629,
+  "survival_rows": 602,
+  "mutation_samples": 314,
+  "methylation450_samples": 155,
+  "surv_mut_overlap": 311,
+  "after_patient_dedup": 311,
+  "after_survival_qc": 310,
+  "events": 237,
+  "censored": 73,
+  "multiomics_n": 133,
+  "multiomics_events": 89,
+  "multiomics_censored": 44,
+  "multiomics_idh1_mut": 7,
+  "multiomics_idh1_wt": 126,
+  "mutclin_n": 310,
+  "mutclin_events": 237
+}

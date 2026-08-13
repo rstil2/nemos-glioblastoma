@@ -1,0 +1,76 @@
+{
+  "note": ["IDH1-WT proxy for WHO CNS5 GBM; IDH2 not assessed in this MC3 gene panel extract"],
+  "hm450_all_n": [133],
+  "hm450_IDH1wt_n": [126],
+  "mutclin_all_n": [310],
+  "mutclin_IDH1wt_n": [294],
+  "cindex": [
+    {
+      "cohort": "hm450_all",
+      "features": "clinical",
+      "model": "cox",
+      "n": 133,
+      "events": 89,
+      "idh1_mut_excluded": true,
+      "cindex": 0.6763,
+      "ci_low": 0.6092,
+      "ci_high": 0.7396
+    },
+    {
+      "cohort": "hm450_IDH1wt",
+      "features": "clinical",
+      "model": "cox",
+      "n": 126,
+      "events": 88,
+      "idh1_mut_excluded": true,
+      "cindex": 0.6577,
+      "ci_low": 0.5936,
+      "ci_high": 0.7246
+    },
+    {
+      "cohort": "hm450_all",
+      "features": "clinical_MGMT",
+      "model": "cox",
+      "n": 133,
+      "events": 89,
+      "idh1_mut_excluded": true,
+      "cindex": 0.6733,
+      "ci_low": 0.5852,
+      "ci_high": 0.7428
+    },
+    {
+      "cohort": "hm450_IDH1wt",
+      "features": "clinical_MGMT",
+      "model": "cox",
+      "n": 126,
+      "events": 88,
+      "idh1_mut_excluded": true,
+      "cindex": 0.652,
+      "ci_low": 0.5807,
+      "ci_high": 0.7159
+    },
+    {
+      "cohort": "mutclin_all",
+      "features": "clinical",
+      "model": "cox",
+      "n": 310,
+      "events": 237,
+      "idh1_mut_excluded": true,
+      "cindex": 0.6286,
+      "ci_low": 0.5869,
+      "ci_high": 0.672
+    },
+    {
+      "cohort": "mutclin_IDH1wt",
+      "features": "clinical",
+      "model": "cox",
+      "n": 294,
+      "events": 232,
+      "idh1_mut_excluded": true,
+      "cindex": 0.6011,
+      "ci_low": 0.5598,
+      "ci_high": 0.6427
+    }
+  ],
+  "interactions_any_sig": [false]
+}

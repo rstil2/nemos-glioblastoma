@@ -1,0 +1,30 @@
+Reading rebuild/data/raw/xena/TCGA.GBM.sampleMap/HumanMethylation450.gz
+Reading rebuild/data/raw/xena/TCGA.GBM.sampleMap/HumanMethylation27.gz
+$hm450_mgmt_samples
+[1] 155
+
+$hm27_mgmt_samples
+[1] 288
+
+$mutclin_with_mgmt_any
+[1] 263
+
+$multiomics_hm450_n
+[1] 133
+
+$multiomics_hm27_n
+[1] 132
+
+$multiomics_hm450_events
+[1] 89
+
+$multiomics_hm27_events
+[1] 104
+
+$mgmt_meth_rate_hm450
+[1] 0.4360902
+
+$mgmt_meth_rate_hm27
+[1] 0.4090909
+
+MGMT cohorts written.

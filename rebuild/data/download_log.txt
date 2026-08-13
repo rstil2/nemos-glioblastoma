@@ -1,0 +1,50 @@
+Generating hub for:
+TCGA.GBM.sampleMap/HumanMethylation27
+TCGA.GBM.sampleMap/HumanMethylation450
+TCGA.GBM.sampleMap/GBM_clinicalMatrix
+mc3_gene_level/GBM_mc3_gene_level.txt
+survival/GBM_survival.txt
+This will check url status, please be patient.
+All downloaded files will under directory rebuild/data/raw/xena.
+The 'trans_slash' option is FALSE, keep same directory structure as Xena.
+Creating directories for datasets...
+Downloading TCGA.GBM.sampleMap/HumanMethylation27.gz
+trying URL 'https://tcga.xenahubs.net/download/TCGA.GBM.sampleMap/HumanMethylation27.gz'
+Content type 'binary/octet-stream' length 15625915 bytes (14.9 MB)
+==================================================
+downloaded 14.9 MB
+
+Downloading TCGA.GBM.sampleMap/HumanMethylation450.gz
+trying URL 'https://tcga.xenahubs.net/download/TCGA.GBM.sampleMap/HumanMethylation450.gz'
+Content type 'binary/octet-stream' length 142594568 bytes (136.0 MB)
+==================================================
+downloaded 136.0 MB
+
+Downloading TCGA.GBM.sampleMap/GBM_clinicalMatrix
+trying URL 'https://tcga.xenahubs.net/download/TCGA.GBM.sampleMap/GBM_clinicalMatrix'
+Content type 'binary/octet-stream' length 610062 bytes (595 KB)
+==================================================
+downloaded 595 KB
+
+Downloading mc3_gene_level/GBM_mc3_gene_level.txt.gz
+trying URL 'https://tcga.xenahubs.net/download/mc3_gene_level/GBM_mc3_gene_level.txt.gz'
+Content type 'text/plain' length 390249 bytes (381 KB)
+==================================================
+downloaded 381 KB
+
+Downloading survival/GBM_survival.txt
+trying URL 'https://tcga.xenahubs.net/download/survival/GBM_survival.txt'
+Content type 'text/plain' length 29953 bytes (29 KB)
+==================================================
+downloaded 29 KB
+
+Warning message:
+One or more parsing issues, call `problems()` on your data frame for details,
+e.g.:
+  dat <- vroom(...)
+  problems(dat) 
+Done. Files in /Users/stillwell/Documents/Google Drive/NEMOS/rebuild/data/raw/xena
+[1] "rebuild/data/raw/xena/mc3_gene_level"    
+[2] "rebuild/data/raw/xena/survival"          
+[3] "rebuild/data/raw/xena/TCGA.GBM.sampleMap"
+[4] "rebuild/data/raw/xena/xena_prepared.rds" 

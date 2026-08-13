@@ -1,0 +1,33 @@
+August 13, 2026
+
+The Editorial Office
+Computers in Biology and Medicine
+Elsevier
+
+Dear Editor,
+
+Please find enclosed our manuscript:
+
+“Benchmarking Clinical, Mutation, and Methylation Features for Glioblastoma Survival in TCGA: Limited Gains from Multi-Omics Combination and Underpowered Mutation-by-Methylation Interaction Tests”
+
+by R. Craig Stillwell, Campbellsville University, submitted as an original research article.
+
+What is known
+Multi-omics models are frequently proposed for glioblastoma survival prediction, and methylation is often hypothesized to modify the prognostic effect of driver mutations. Many studies under-report modality overlap, use weak baselines, or over-interpret null interaction findings.
+
+What this study adds
+Using a fully reproducible UCSC Xena TCGA-GBM pipeline, we show that Methylation450 overlap—not clinical ascertainment—limits multi-omics sample size (n=133 multi-omics vs n=310 survival+mutation). Cross-validated clinical models dominate discrimination; combined mutation/methylation features do not clearly outperform clinical covariates alone. Mutation-by-mean-methylation interactions are not BH-significant, and simulation-based power for modest interaction effects is low. We therefore interpret the null as “not detectable under current N/features,” not as biological absence.
+
+Why Computers in Biology and Medicine
+The contribution is computational and evaluative: transparent cohort-overlap accounting, standard survival benchmarks, multiplicity-corrected interaction tests, and power analysis for a commonly overstated multi-omics claim.
+
+This manuscript has not been published elsewhere and is not under consideration by another journal. A prior related submission to Computer Methods and Programs in Biomedicine (CMPB-D-26-05959) was rejected; the present manuscript is a ground-up rebuild from public data with real analysis outputs only.
+
+Sincerely,
+
+R. Craig Stillwell
+Corresponding Author
+School of Business, Economics and Technology
+Campbellsville University
+Campbellsville, KY, USA
+rcstillwell@campbellsville.edu

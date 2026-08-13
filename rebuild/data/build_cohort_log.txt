@@ -1,0 +1,66 @@
+Raw files:
+rebuild/data/raw/xena/download_manifest.json
+rebuild/data/raw/xena/mc3_gene_level/GBM_mc3_gene_level.txt.gz
+rebuild/data/raw/xena/survival/GBM_survival.txt
+rebuild/data/raw/xena/TCGA.GBM.sampleMap/GBM_clinicalMatrix
+rebuild/data/raw/xena/TCGA.GBM.sampleMap/HumanMethylation27.gz
+rebuild/data/raw/xena/TCGA.GBM.sampleMap/HumanMethylation450.gz
+rebuild/data/raw/xena/xena_prepared.rds
+Reading clinical...
+Reading survival...
+Reading mutations...
+Reading methylation450 (slow)...
+Age cols: age_at_initial_pathologic_diagnosis
+Sex cols: gender
+Driver genes present: TP53, PTEN, EGFR, IDH1, NF1, PIK3R1, PIK3CA, RB1, PDGFRA, ATRX
+Computing global mean methylation for 155 samples...
+Cohort flowchart:
+$clinical_rows
+[1] 629
+
+$survival_rows
+[1] 602
+
+$mutation_samples
+[1] 314
+
+$methylation450_samples
+[1] 155
+
+$surv_mut_overlap
+[1] 311
+
+$after_patient_dedup
+[1] 311
+
+$after_survival_qc
+[1] 310
+
+$events
+[1] 237
+
+$censored
+[1] 73
+
+$multiomics_n
+[1] 133
+
+$multiomics_events
+[1] 89
+
+$multiomics_censored
+[1] 44
+
+$multiomics_idh1_mut
+[1] 7
+
+$multiomics_idh1_wt
+[1] 126
+
+$mutclin_n
+[1] 310
+
+$mutclin_events
+[1] 237
+
+Wrote: rebuild/data/processed

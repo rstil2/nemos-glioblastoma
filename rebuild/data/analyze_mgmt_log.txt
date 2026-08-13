@@ -1,0 +1,80 @@
+hm450_mgmt_n133 | clinical | cox | C=0.676
+hm450_mgmt_n133 | clinical | coxnet | C=0.653
+hm450_mgmt_n133 | clinical | rsf | C=0.559
+hm450_mgmt_n133 | MGMT_STP27 | cox | C=0.511
+hm450_mgmt_n133 | MGMT_STP27 | coxnet | C=NA
+hm450_mgmt_n133 | MGMT_STP27 | rsf | C=0.509
+hm450_mgmt_n133 | clinical_MGMT | cox | C=0.673
+hm450_mgmt_n133 | clinical_MGMT | coxnet | C=0.654
+hm450_mgmt_n133 | clinical_MGMT | rsf | C=0.607
+hm450_mgmt_n133 | clinical_mut_MGMT | cox | C=0.64
+hm450_mgmt_n133 | clinical_mut_MGMT | coxnet | C=0.641
+hm450_mgmt_n133 | clinical_mut_MGMT | rsf | C=0.598
+hm450_mgmt_n133 | clinical_mut_meanMeth_MGMT | cox | C=0.632
+hm450_mgmt_n133 | clinical_mut_meanMeth_MGMT | coxnet | C=0.621
+hm450_mgmt_n133 | clinical_mut_meanMeth_MGMT | rsf | C=0.589
+hm27_mgmt_n132 | clinical | cox | C=0.643
+hm27_mgmt_n132 | clinical | coxnet | C=0.635
+hm27_mgmt_n132 | clinical | rsf | C=0.559
+hm27_mgmt_n132 | MGMT_STP27 | cox | C=0.539
+hm27_mgmt_n132 | MGMT_STP27 | coxnet | C=NA
+hm27_mgmt_n132 | MGMT_STP27 | rsf | C=0.504
+hm27_mgmt_n132 | clinical_MGMT | cox | C=0.647
+hm27_mgmt_n132 | clinical_MGMT | coxnet | C=0.64
+hm27_mgmt_n132 | clinical_MGMT | rsf | C=0.547
+hm27_mgmt_n132 | clinical_mut_MGMT | cox | C=0.627
+hm27_mgmt_n132 | clinical_mut_MGMT | coxnet | C=0.633
+hm27_mgmt_n132 | clinical_mut_MGMT | rsf | C=0.596
+There were 50 or more warnings (use warnings() to see the first 50)
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+Done
+             cohort          features  model     n events    cindex    ci_low
+             <char>            <char> <char> <int>  <int>     <num>     <num>
+ 1: hm450_mgmt_n133          clinical    cox   133     89 0.6762925 0.6091660
+ 2: hm450_mgmt_n133     clinical_MGMT    cox   133     89 0.6727749 0.6015254
+ 3: hm450_mgmt_n133     clinical_MGMT coxnet   133     89 0.6535504 0.5913244
+ 4: hm450_mgmt_n133          clinical coxnet   133     89 0.6528959 0.5802430
+ 5:  hm27_mgmt_n132     clinical_MGMT    cox   132    104 0.6472005 0.5744939
+ 6:  hm27_mgmt_n132          clinical    cox   132    104 0.6432872 0.5633241
+ 7: hm450_mgmt_n133 clinical_mut_MGMT coxnet   133     89 0.6410340 0.5714324
+ 8:  hm27_mgmt_n132     clinical_MGMT coxnet   132    104 0.6402769 0.5860578
+ 9: hm450_mgmt_n133 clinical_mut_MGMT    cox   133     89 0.6402160 0.5713664
+10:  hm27_mgmt_n132          clinical coxnet   132    104 0.6348585 0.5668270
+      ci_high
+        <num>
+ 1: 0.7395566
+ 2: 0.7475244
+ 3: 0.7259452
+ 4: 0.7242144
+ 5: 0.7033430
+ 6: 0.6927053
+ 7: 0.6992362
+ 8: 0.7086657
+ 9: 0.7081191
+10: 0.7048712
+Index: <cohort>
+   cohort   gene     n events mut_n mgmt_meth_n        HR    CI_low   CI_high
+   <char> <char> <int>  <int> <int>       <int>     <num>     <num>     <num>
+1:  hm450   TP53   133     89    36          58 0.7824659 0.2850379  2.147970
+2:  hm450   PTEN   133     89    44          58 0.4611096 0.1835358  1.158477
+3:  hm450   EGFR   133     89    27          58 0.7407389 0.2374632  2.310649
+4:  hm450    NF1   133     89    18          58 1.9061954 0.5532845  6.567292
+5:   hm27   TP53   132    104    45          54 0.9252341 0.3868937  2.212645
+6:   hm27   PTEN   132    104    45          54 0.4667435 0.1942270  1.121623
+7:   hm27   EGFR   132    104    32          54 1.2656615 0.4618051  3.468778
+8:   hm27    NF1   132    104    13          54 2.9137125 0.7995229 10.618483
+            p     p_adj
+        <num>     <num>
+1: 0.63399022 0.7393685
+2: 0.09955464 0.2801119
+3: 0.60512411 0.7393685
+4: 0.30670124 0.6134025
+5: 0.86132604 0.8613260
+6: 0.08849062 0.2801119
+7: 0.64694739 0.7393685
+8: 0.10504195 0.2801119

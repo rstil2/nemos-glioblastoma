@@ -1,0 +1,145 @@
+{
+  "timestamp": ["2026-08-13 16:47:14.228901"],
+  "mgmt_flow": {
+    "hm450_mgmt_samples": [155],
+    "hm27_mgmt_samples": [288],
+    "mutclin_with_mgmt_any": [263],
+    "multiomics_hm450_n": [133],
+    "multiomics_hm27_n": [132],
+    "multiomics_hm450_events": [89],
+    "multiomics_hm27_events": [104],
+    "mgmt_meth_rate_hm450": [0.4361],
+    "mgmt_meth_rate_hm27": [0.4091]
+  },
+  "best_hm450": [
+    {
+      "cohort": "hm450_mgmt_n133",
+      "features": "clinical",
+      "model": "cox",
+      "n": 133,
+      "events": 89,
+      "cindex": 0.6763,
+      "ci_low": 0.6092,
+      "ci_high": 0.7396
+    }
+  ],
+  "best_hm27": [
+    {
+      "cohort": "hm27_mgmt_n132",
+      "features": "clinical_MGMT",
+      "model": "cox",
+      "n": 132,
+      "events": 104,
+      "cindex": 0.6472,
+      "ci_low": 0.5745,
+      "ci_high": 0.7033
+    }
+  ],
+  "any_mut_mgmt_sig": [false],
+  "interactions": [
+    {
+      "cohort": "hm450",
+      "gene": "TP53",
+      "n": 133,
+      "events": 89,
+      "mut_n": 36,
+      "mgmt_meth_n": 58,
+      "HR": 0.7825,
+      "CI_low": 0.285,
+      "CI_high": 2.148,
+      "p": 0.634,
+      "p_adj": 0.7394
+    },
+    {
+      "cohort": "hm450",
+      "gene": "PTEN",
+      "n": 133,
+      "events": 89,
+      "mut_n": 44,
+      "mgmt_meth_n": 58,
+      "HR": 0.4611,
+      "CI_low": 0.1835,
+      "CI_high": 1.1585,
+      "p": 0.0996,
+      "p_adj": 0.2801
+    },
+    {
+      "cohort": "hm450",
+      "gene": "EGFR",
+      "n": 133,
+      "events": 89,
+      "mut_n": 27,
+      "mgmt_meth_n": 58,
+      "HR": 0.7407,
+      "CI_low": 0.2375,
+      "CI_high": 2.3106,
+      "p": 0.6051,
+      "p_adj": 0.7394
+    },
+    {
+      "cohort": "hm450",
+      "gene": "NF1",
+      "n": 133,
+      "events": 89,
+      "mut_n": 18,
+      "mgmt_meth_n": 58,
+      "HR": 1.9062,
+      "CI_low": 0.5533,
+      "CI_high": 6.5673,
+      "p": 0.3067,
+      "p_adj": 0.6134
+    },
+    {
+      "cohort": "hm27",
+      "gene": "TP53",
+      "n": 132,
+      "events": 104,
+      "mut_n": 45,
+      "mgmt_meth_n": 54,
+      "HR": 0.9252,
+      "CI_low": 0.3869,
+      "CI_high": 2.2126,
+      "p": 0.8613,
+      "p_adj": 0.8613
+    },
+    {
+      "cohort": "hm27",
+      "gene": "PTEN",
+      "n": 132,
+      "events": 104,
+      "mut_n": 45,
+      "mgmt_meth_n": 54,
+      "HR": 0.4667,
+      "CI_low": 0.1942,
+      "CI_high": 1.1216,
+      "p": 0.0885,
+      "p_adj": 0.2801
+    },
+    {
+      "cohort": "hm27",
+      "gene": "EGFR",
+      "n": 132,
+      "events": 104,
+      "mut_n": 32,
+      "mgmt_meth_n": 54,
+      "HR": 1.2657,
+      "CI_low": 0.4618,
+      "CI_high": 3.4688,
+      "p": 0.6469,
+      "p_adj": 0.7394
+    },
+    {
+      "cohort": "hm27",
+      "gene": "NF1",
+      "n": 132,
+      "events": 104,
+      "mut_n": 13,
+      "mgmt_meth_n": 54,
+      "HR": 2.9137,
+      "CI_low": 0.7995,
+      "CI_high": 10.6185,
+      "p": 0.105,
+      "p_adj": 0.2801
+    }
+  ]
+}
